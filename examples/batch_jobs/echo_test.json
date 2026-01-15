@@ -1,0 +1,10 @@
+{
+  "type": "echo",
+  "payload": {
+    "user_id": 123,
+    "action": "test_echo",
+    "data": {
+      "nested": "value"
+    }
+  }
+}

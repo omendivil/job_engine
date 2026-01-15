@@ -1,0 +1,6 @@
+{
+  "type": "sleep",
+  "payload": {
+    "duration": 2
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "fail_n_times",
+  "payload": {
+    "fail_count": 3
+  }
+}

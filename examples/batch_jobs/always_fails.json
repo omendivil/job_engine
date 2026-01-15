@@ -1,0 +1,6 @@
+{
+  "type": "always_fail",
+  "payload": {
+    "message": "This job is designed to fail and move to DEAD"
+  }
+}
